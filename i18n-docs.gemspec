@@ -16,10 +16,13 @@ Gem::Specification.new do |s|
   s.email       = 'eduard.schaeli@localsearch.ch'
   s.files       = `git ls-files`.split("\n")
   s.homepage    = 'https://github.com/local-ch/i18n-docs'
+  s.required_ruby_version = '>= 3.0'
 
   # dependencies
+  s.add_dependency('csv')
   s.add_dependency('rake')
 
+  s.add_development_dependency('rdoc')
   s.add_development_dependency('mocha', '~> 0.13.3')
   s.add_development_dependency('test-unit', '~> 3.5.5')
   s.add_development_dependency('simplecov', '~> 0.16.1')
