@@ -16,6 +16,7 @@ Gem::Specification.new do |s|
   s.email       = 'eduard.schaeli@localsearch.ch'
   s.files       = `git ls-files`.split("\n")
   s.homepage    = 'https://github.com/local-ch/i18n-docs'
+  s.required_ruby_version = '>= 3.0'
 
   # dependencies
   s.add_dependency('rake')
