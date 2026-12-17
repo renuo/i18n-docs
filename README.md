@@ -145,6 +145,12 @@ Follow this: http://stackoverflow.com/questions/12562697/opensslsslsslerror-ssl-
 
 ## CHANGELOG
 
+### 0.3.0
+
+* add support for ruby 3.3, 3.4 and 4.0
+* drop support for ruby < 3.0
+* add `csv` as a runtime dependency (no longer a default gem since ruby 3.4)
+
 ### 0.2.0
 
 * fix for ruby 3.1
