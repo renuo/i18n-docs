@@ -19,6 +19,7 @@ Gem::Specification.new do |s|
   s.required_ruby_version = '>= 3.0'
 
   # dependencies
+  s.add_dependency('csv')
   s.add_dependency('rake')
 
   s.add_development_dependency('mocha', '~> 0.13.3')
