@@ -22,6 +22,7 @@ Gem::Specification.new do |s|
   s.add_dependency('csv')
   s.add_dependency('rake')
 
+  s.add_development_dependency('rdoc')
   s.add_development_dependency('mocha', '~> 0.13.3')
   s.add_development_dependency('test-unit', '~> 3.5.5')
   s.add_development_dependency('simplecov', '~> 0.16.1')
